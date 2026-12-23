@@ -94,6 +94,76 @@
       "id": "rust",
       "slug": "rust",
       "title": "Rust: язык, стандартная библиотека, книга и справочник"
+    },
+    {
+      "id": "requests",
+      "slug": "requests",
+      "title": "Requests (Python)"
+    },
+    {
+      "id": "pytest",
+      "slug": "pytest",
+      "title": "pytest (Python)"
+    },
+    {
+      "id": "django",
+      "slug": "django~6.1",
+      "title": "Django (Python)"
+    },
+    {
+      "id": "drf",
+      "slug": "django_rest_framework",
+      "title": "Django REST Framework (Python)"
+    },
+    {
+      "id": "flask",
+      "slug": "flask",
+      "title": "Flask (Python)"
+    },
+    {
+      "id": "jinja",
+      "slug": "jinja~3.1",
+      "title": "Jinja (Python)"
+    },
+    {
+      "id": "celery",
+      "slug": "celery",
+      "title": "Celery (Python)"
+    },
+    {
+      "id": "click",
+      "slug": "click",
+      "title": "Click (Python)"
+    },
+    {
+      "id": "numpy",
+      "slug": "numpy~2.5",
+      "title": "NumPy (Python)"
+    },
+    {
+      "id": "pandas",
+      "slug": "pandas~3",
+      "title": "pandas (Python)"
+    },
+    {
+      "id": "polars",
+      "slug": "polars",
+      "title": "Polars (Python)"
+    },
+    {
+      "id": "matplotlib",
+      "slug": "matplotlib",
+      "title": "Matplotlib (Python)"
+    },
+    {
+      "id": "scikit-learn",
+      "slug": "scikit_learn",
+      "title": "scikit-learn (Python)"
+    },
+    {
+      "id": "pytorch",
+      "slug": "pytorch~2.15",
+      "title": "PyTorch (Python)"
     }
   ],
   "pypi": [
@@ -136,6 +206,54 @@
     {
       "id": "python-multipart",
       "version": "0.0.32"
+    },
+    {
+      "id": "aiohttp",
+      "version": "3.14.5"
+    },
+    {
+      "id": "beautifulsoup4",
+      "version": "4.15.0"
+    },
+    {
+      "id": "pillow",
+      "version": "13.0.0"
+    },
+    {
+      "id": "redis",
+      "version": "8.2.1"
+    },
+    {
+      "id": "alembic",
+      "version": "1.20.1"
+    },
+    {
+      "id": "psycopg",
+      "version": "3.3.10"
+    },
+    {
+      "id": "typer",
+      "version": "0.29.5"
+    },
+    {
+      "id": "rich",
+      "version": "15.0.0"
+    },
+    {
+      "id": "loguru",
+      "version": "0.8.0"
+    },
+    {
+      "id": "pydantic-settings",
+      "version": "2.16.4"
+    },
+    {
+      "id": "tenacity",
+      "version": "9.2.1"
+    },
+    {
+      "id": "clickhouse-connect",
+      "version": "1.14.0"
     }
   ],
   "npm": [

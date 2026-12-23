@@ -67,8 +67,11 @@ systemctl --user enable --now docs-mcp
 
 ## Наборы
 MDN (HTML, CSS, JavaScript, Web API, HTTP, SVG), Node.js 22, Python 3.11, FastAPI, PostgreSQL 17, ClickHouse 26.8 LTS, Rust 1.100.1 (std, книга, справочник, коды ошибок), nginx, Playwright, Leaflet 1.9,
-MapLibre GL JS 6.22 (API) и спецификация стиля MapLibre 27.6 (`style.json`: слои, свойства, выражения, источники), Next.js 16.5, React 19.3, Git, Bash,
-а также пакеты из `converter/uv.lock` ровно тех версий: openpyxl, SQLAlchemy, Pydantic, HTTPX, Starlette, Uvicorn, asyncpg, PyJWT, PyYAML, python-multipart.
+MapLibre GL JS 6.22 (API) и спецификация стиля MapLibre 27.6 (`style.json`: слои, свойства, выражения, источники), Next.js 16.5, React 19.3, Git, Bash.
+
+Популярные библиотеки Python из DevDocs: Requests 2.34, pytest 9.2, Django 6.1, Django REST Framework 3.18, Flask 3.1, Jinja 3.1, Celery 5.7, Click 8.5, NumPy 2.5, pandas 3.1, Polars 2.2, Matplotlib 3.11, scikit-learn 1.10, PyTorch 2.15.
+
+Пакеты Python из PyPI (сигнатуры и описания из исходников): openpyxl, SQLAlchemy, Pydantic, HTTPX, Starlette, Uvicorn, asyncpg, PyJWT, PyYAML, python-multipart (из `converter/uv.lock`), а также aiohttp, beautifulsoup4, Pillow, redis, Alembic, psycopg, Typer, Rich, Loguru, pydantic-settings, tenacity, clickhouse-connect.
 
 - MapLibre в DevDocs — 6.22.0, на сервере VersaTiles — 6.21.0: метод из 6.22 там может отсутствовать.
 - Next.js — 16.5.1; в проектах a3 его нет, под свой проект версия меняется в `sets.json`.
@@ -81,7 +84,7 @@ MapLibre GL JS 6.22 (API) и спецификация стиля MapLibre 27.6 (
 Источники: documents.devdocs.io, pypi.org, registry.npmjs.org (контрольные суммы файлов сверяются) и github.com/ClickHouse/ClickHouse (shallow sparse checkout). Код пакетов не выполняется, только разбирается.
 
 ## Проверка
-`node test.mjs` (проверяет stdio, поиск и чтение, а также общий HTTP-сервер с несколькими клиентами Streamable HTTP и SSE). Когда загружены все наборы, сервер занимает около 0,65 ГБ памяти; при работе нескольких клиентов через `--http` память общая. Лишние наборы можно удалить из `data/`.
+`node test.mjs` (проверяет stdio, поиск и чтение, а также общий HTTP-сервер с несколькими клиентами Streamable HTTP и SSE). Когда загружены все 57 наборов, сервер занимает около 0,7 ГБ памяти; при работе нескольких клиентов через `--http` память общая. Лишние наборы можно удалить из `data/`.
 
 ## Лицензии
 Тексты принадлежат авторам, лицензия каждого набора показана в `docs_sets`. MDN — CC BY-SA 2.5 или новее: при перепечатке нужна ссылка на источник.

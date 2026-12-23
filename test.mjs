@@ -21,6 +21,8 @@ const GOLD = [
   ['useEffect', 2, 'react/', /cleanup/i], ['useState', 2, 'react/', /initialState/], ['Suspense', 3, 'react/', /fallback/], ['useActionState', 3, 'react/', /action/i],
   ['Vec::push', 2, 'rust/std/vec/struct.vec#method.push', /Appends an element/i], ['HashMap', 3, 'rust/std/collections/', /hash/i], ['Iterator::flat_map', 3, 'rust/std/iter/trait.iterator#method.flat_map', /flat_map/i], ['Option::unwrap_or', 3, 'rust/std/option/enum.option#method.unwrap_or', /default/i], ['ownership borrowing', 8, 'rust/book/', /borrow/i],
   ['AggregatingMergeTree', 2, 'clickhouse/reference/engines/', /aggregate/i], ['ReplacingMergeTree', 2, 'clickhouse/reference/engines/', /duplicate|dedup|version/i], ['arrayMap', 2, 'clickhouse/reference/functions/', /arrayMap/i], ['system.parts', 2, 'clickhouse/reference/system-tables/', /part/i], ['max_memory_usage', 2, 'clickhouse/reference/settings/', /memory/i],
+  ['Session.request', 3, 'requests/', /method|url/i], ['monkeypatch', 4, 'pytest/', /monkeypatch/i], ['select_related', 3, 'django/', /foreign/i], ['Blueprint', 4, 'flask/', /blueprint/i], ['apply_async', 4, 'celery/', /task|args/i], ['numpy.einsum', 2, 'numpy/', /subscripts/i], ['DataFrame.groupby', 3, 'pandas/', /group/i], ['DataFrame.group_by', 3, 'polars/', /group/i], ['Axes.plot', 3, 'matplotlib/', /plot/i], ['RandomForestClassifier', 3, 'scikit-learn/', /forest|n_estimators/i], ['torch.nn.Linear', 3, 'pytorch/', /in_features/i],
+  ['ClientSession', 3, 'aiohttp/', /class ClientSession/], ['BeautifulSoup', 3, 'beautifulsoup4/', /class BeautifulSoup/], ['Image.open', 3, 'pillow/', /def open/], ['redis.client.Redis', 3, 'redis/', /class Redis/], ['DefaultImpl.add_column', 3, 'alembic/', /def add_column/], ['AsyncConnection', 3, 'psycopg/', /class AsyncConnection/], ['typer.main.Typer', 3, 'typer/', /class Typer/], ['rich.console.Console', 3, 'rich/', /class Console/], ['BaseSettings', 3, 'pydantic-settings/', /class BaseSettings/], ['tenacity.retry', 3, 'tenacity/', /def retry/], ['create_client', 3, 'clickhouse-connect/', /def create_client/],
 ];
 try {
   ok((await rpc('initialize', { protocolVersion: '2025-06-18' })).result.serverInfo.name === 'docs'); ok((await rpc('tools/list')).result.tools.length === 3);
@@ -56,7 +58,7 @@ try {
     const hRes = await fetch(`${baseUrl}/health`);
     ok(hRes.status === 200, `health status ${hRes.status}`);
     const health = await hRes.json();
-    ok(health.ok === true && health.name === 'docs' && health.sets >= 31, JSON.stringify(health));
+    ok(health.ok === true && health.name === 'docs' && health.sets >= 57, JSON.stringify(health));
 
     // 2. Origin check (DNS rebinding protection)
     const badOrigin = await fetch(`${baseUrl}/mcp`, {
