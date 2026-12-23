@@ -1,0 +1,168 @@
+{
+  "devdocs": [
+    {
+      "id": "html",
+      "slug": "html",
+      "title": "HTML (MDN)"
+    },
+    {
+      "id": "css",
+      "slug": "css",
+      "title": "CSS (MDN)"
+    },
+    {
+      "id": "js",
+      "slug": "javascript",
+      "title": "JavaScript (MDN)"
+    },
+    {
+      "id": "dom",
+      "slug": "dom",
+      "title": "Web API: DOM, Canvas, WebGL, Fetch… (MDN)"
+    },
+    {
+      "id": "http",
+      "slug": "http",
+      "title": "HTTP, заголовки, CSP (MDN)"
+    },
+    {
+      "id": "svg",
+      "slug": "svg",
+      "title": "SVG (MDN)"
+    },
+    {
+      "id": "node",
+      "slug": "node~22_lts",
+      "title": "Node.js"
+    },
+    {
+      "id": "python",
+      "slug": "python~3.11",
+      "title": "Python: язык и стандартная библиотека"
+    },
+    {
+      "id": "fastapi",
+      "slug": "fastapi",
+      "title": "FastAPI"
+    },
+    {
+      "id": "postgresql",
+      "slug": "postgresql~17",
+      "title": "PostgreSQL"
+    },
+    {
+      "id": "nginx",
+      "slug": "nginx",
+      "title": "nginx"
+    },
+    {
+      "id": "playwright",
+      "slug": "playwright",
+      "title": "Playwright"
+    },
+    {
+      "id": "maplibre",
+      "slug": "maplibre_gl",
+      "title": "MapLibre GL JS"
+    },
+    {
+      "id": "nextjs",
+      "slug": "nextjs",
+      "title": "Next.js"
+    },
+    {
+      "id": "react",
+      "slug": "react",
+      "title": "React"
+    },
+    {
+      "id": "leaflet",
+      "slug": "leaflet~1.9",
+      "title": "Leaflet"
+    },
+    {
+      "id": "git",
+      "slug": "git",
+      "title": "Git"
+    },
+    {
+      "id": "bash",
+      "slug": "bash",
+      "title": "Bash"
+    },
+    {
+      "id": "rust",
+      "slug": "rust",
+      "title": "Rust: язык, стандартная библиотека, книга и справочник"
+    }
+  ],
+  "pypi": [
+    {
+      "id": "openpyxl",
+      "version": "3.1.5"
+    },
+    {
+      "id": "sqlalchemy",
+      "version": "2.1.8"
+    },
+    {
+      "id": "pydantic",
+      "version": "2.13.4"
+    },
+    {
+      "id": "httpx",
+      "version": "0.28.1"
+    },
+    {
+      "id": "starlette",
+      "version": "1.4.0"
+    },
+    {
+      "id": "uvicorn",
+      "version": "0.52.1"
+    },
+    {
+      "id": "asyncpg",
+      "version": "0.32.0"
+    },
+    {
+      "id": "pyjwt",
+      "version": "2.13.0"
+    },
+    {
+      "id": "pyyaml",
+      "version": "6.0.3"
+    },
+    {
+      "id": "python-multipart",
+      "version": "0.0.32"
+    }
+  ],
+  "npm": [
+    {
+      "id": "maplibre-style",
+      "package": "@maplibre/maplibre-gl-style-spec",
+      "version": "27.6.0",
+      "file": "dist/latest.json",
+      "kind": "maplibre-style-spec"
+    }
+  ],
+  "git": [
+    {
+      "id": "clickhouse",
+      "repo": "https://github.com/ClickHouse/ClickHouse.git",
+      "ref": "v26.8.73.10-lts",
+      "title": "ClickHouse",
+      "version": "26.8 LTS",
+      "license": "CC BY-NC-SA 4.0. © ClickHouse, Inc.",
+      "root": "docs",
+      "paths": [
+        "docs/reference",
+        "docs/concepts",
+        "docs/guides",
+        "docs/get-started",
+        "docs/integrations"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[Unit]
+Description=docs-mcp — Offline Documentation MCP Server (HTTP)
+After=network.target
+
+[Service]
+Type=simple
+# Для системной установки (/etc/systemd/system/) раскомментируйте и укажите пользователя:
+# User=tsr
+# Group=tsr
+WorkingDirectory=/home/tsr/a3/docs-mcp
+
+Environment=DOCS_HTTP=1
+# Для доступа из Docker (например, Open WebUI) или локальной сети задайте 0.0.0.0:
+Environment=DOCS_HOST=127.0.0.1
+Environment=DOCS_PORT=8765
+# Необязательные параметры:
+# Environment=DOCS_PRELOAD=1
+# Environment="DOCS_DIRS=панель=/путь/a3/dashboard;ds=/путь/a3/ds"
+# Environment=DOCS_DATA=/путь/к/data
+
+ExecStart=/usr/bin/node /home/tsr/a3/docs-mcp/server.mjs
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=10
+KillSignal=SIGTERM
+NoNewPrivileges=yes
+
+[Install]
+# Для systemd --user замените на default.target:
+WantedBy=multi-user.target
